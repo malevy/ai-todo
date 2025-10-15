@@ -1,0 +1,11 @@
+spring:
+  # PostgreSQL (Docker)
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tododb
+    username: todouser
+    password: todopass
+
+    # Connection Pool
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 2

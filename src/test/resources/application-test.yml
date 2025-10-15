@@ -1,0 +1,7 @@
+spring:
+  # Testcontainers will override these automatically
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test
+
+  jpa:
+    show-sql: false
